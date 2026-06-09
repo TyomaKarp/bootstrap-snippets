@@ -1,0 +1,25 @@
+{
+    "name": "bootstrap-snippets",
+    "displayName": "Bootstrap Snippets Extension Pack",
+    "description": "Быстрый вызов пустых адаптивных шаблонов страниц магазина",
+    "version": "1.0.0",
+    "publisher": "Genry-r13",
+    "engines": {
+        "vscode": "^1.60.0"
+    },
+    "categories": [
+        "Snippets"
+    ],
+    "contributes": {
+        "snippets": [
+            {
+                "language": "html",
+                "path": "./snippets/html.json"
+            }
+        ]
+    },
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/TyomaKarp/bootstrap-snippets"
+    }
+}
